@@ -2,6 +2,10 @@
     "name": "javascript-sample-test",
     "version": "1.0.0",
     "dependencies": {
-        "web3": "1.2.0"
+        "web3": "1.2.0",
+        "event-source-polyfill": "1.0.26",
+        "browserlist": "1.0.2",
+        "carbon-components": "10.58.15",
+        "aws-axi": "0.1.0"
     }
 }
