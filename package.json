@@ -2,6 +2,8 @@
     "name": "javascript-sample-test",
     "version": "1.0.0",
     "dependencies": {
-        "web3": "1.2.0"
+        "web3": "1.2.0",
+        "airbnb-i18n": "0.0.2",
+        "browserlist": "1.0.2"
     }
 }
